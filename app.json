@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "LogTrack",
+    "slug": "logtrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O aplicativo precisa de acesso à câmera para escanear o código de barras das Notas Fiscais."
+        }
+      ]
+    ]
+  }
+}
